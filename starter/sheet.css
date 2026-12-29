@@ -1,0 +1,7 @@
+body{margin:0;background:#081a29;color:#e8ecd8;font-family:system-ui,"PingFang SC",sans-serif}
+main{max-width:1440px;margin:0 auto 2rem;padding:clamp(12px,3vw,38px)}
+img{width:100%;height:auto;display:block}
+nav{display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0}
+a{color:#ffda90;text-decoration-thickness:1px;text-underline-offset:.3em;font-weight:600}
+a:hover,a:focus-visible{color:#fff}
+p{line-height:1.8;color:#bedbcf;margin:0}

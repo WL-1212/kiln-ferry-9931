@@ -1,0 +1,147 @@
+{
+  "stepMs": 50,
+  "stride": 3,
+  "gravity": 1,
+  "emptySpeed": 12,
+  "loadedSpeed": 8,
+  "halfDeck": 6,
+  "cycle": 32,
+  "near": 32,
+  "killY": 32,
+  "rescueTicks": 14,
+  "reach": 10,
+  "world": [
+    6,
+    250
+  ],
+  "courses": [
+    {
+      "id": "school",
+      "name": "试火台",
+      "cargo": null,
+      "facing": 1,
+      "start": 75,
+      "phase": 0,
+      "anchor": 84,
+      "depot": 213,
+      "light": "apricot",
+      "floors": [
+        {
+          "id": "start",
+          "l": 0,
+          "r": 85,
+          "y": 0,
+          "mark": 75
+        },
+        {
+          "id": "end",
+          "l": 142,
+          "r": 257,
+          "y": 0,
+          "mark": 151
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "东窑",
+      "cargo": {
+        "name": "桃花盏",
+        "x": 45,
+        "pattern": "bud"
+      },
+      "facing": 1,
+      "start": 36,
+      "phase": 0,
+      "anchor": 72,
+      "depot": 232,
+      "light": "ember",
+      "floors": [
+        {
+          "id": "start",
+          "l": 0,
+          "r": 73,
+          "y": 0,
+          "mark": 72
+        },
+        {
+          "id": "step",
+          "l": 136,
+          "r": 175,
+          "y": 0,
+          "mark": 174
+        },
+        {
+          "id": "end",
+          "l": 206,
+          "r": 257,
+          "y": -10,
+          "mark": 218
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "西窑",
+      "cargo": {
+        "name": "浪花盏",
+        "x": 228,
+        "pattern": "wave"
+      },
+      "facing": -1,
+      "start": 237,
+      "phase": 11,
+      "anchor": 144,
+      "depot": 25,
+      "light": "indigo",
+      "floors": [
+        {
+          "id": "start",
+          "l": 216,
+          "r": 257,
+          "y": -10,
+          "mark": 216
+        },
+        {
+          "id": "step",
+          "l": 144,
+          "r": 181,
+          "y": 0,
+          "mark": 144
+        },
+        {
+          "id": "end",
+          "l": 0,
+          "r": 81,
+          "y": -17,
+          "mark": 70
+        }
+      ]
+    }
+  ],
+  "gauge": {
+    "id": "gauge",
+    "name": "试跳尺",
+    "facing": 1,
+    "anchor": 0,
+    "start": 0,
+    "phase": 5,
+    "light": "indigo",
+    "floors": [
+      {
+        "id": "start",
+        "l": -128,
+        "r": 1,
+        "y": 0,
+        "mark": 0
+      },
+      {
+        "id": "end",
+        "l": 64,
+        "r": 88,
+        "y": 0,
+        "mark": 72
+      }
+    ]
+  }
+}

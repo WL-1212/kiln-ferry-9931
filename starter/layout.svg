@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" font-family="PingFang SC, Microsoft YaHei, system-ui, sans-serif">
+ <title>窑口摆渡 · 场景分层与道具定线稿</title>
+ <desc>东窑横剖面，窑工站姿，摆渡车刻线，瓷盏以及东、西窑的坐标关系。</desc>
+ <defs>
+  <pattern id="sheet" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#264755" stroke-width="1" fill="none"/></pattern>
+  <pattern id="tiles" width="32" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H32V20H0Z" fill="#269897" stroke="#102936" stroke-width="2"/><path d="M1 2H31" fill="none" stroke="#bcf5c5" stroke-width="4"/><path d="M10 10L16 6L22 10L16 14Z" fill="#bcf5c5"/></pattern>
+  <linearGradient id="day" x2="0" y2="1"><stop stop-color="#39566a"/><stop offset=".57" stop-color="#ef9064"/><stop offset="1" stop-color="#ffd97e"/></linearGradient>
+  <linearGradient id="coal" x2="0" y2="1"><stop stop-color="#243a49"/><stop offset="1" stop-color="#fa6426"/></linearGradient>
+  <style>
+   text{fill:#fff0c9} .small{font-size:19px;fill:#c2e7dc} .section{font-size:27px;fill:#fbd482;font-weight:700} .cap{font-size:15px;fill:#95c5b4;letter-spacing:3px} .coordinate{font:18px Menlo,monospace;fill:#ffe89b} .guide{stroke:#fbd482;stroke-dasharray:6 5;fill:none;stroke-width:1.8} .sketch{stroke:#122936;stroke-linecap:round;stroke-linejoin:round;stroke-width:4} .thin{stroke:#7ca79a;fill:none;stroke-width:1.5}
+  </style>
+  <g id="cup" class="sketch">
+   <path d="M-12 -7V0H12V-7" fill="#ffd6b5"/>
+   <path d="M-33 -30Q-28 -5 0 -5Q28 -5 33 -30Z" fill="#fff5e4"/>
+   <ellipse cy="-30" rx="33" ry="7.5" fill="#eeafa4"/>
+   <path d="M-20 -20Q0 -9 21 -19" stroke="#cc5145" fill="none" stroke-width="2"/>
+  </g>
+  <g id="runner" class="sketch">
+   <path d="M-9 -45Q-29 -32 -53 -44L-42 -43L-52 -54Q-32 -46 -21 -54Z" fill="#eb4927"/>
+   <path d="M-12 0V-25H12V0H2V-13H-3V0Z" fill="#324860"/>
+   <path d="M-14 -14V-42H9L16 -14Z" fill="#51bfa9"/>
+   <path d="M-17 -23H16" stroke="#b64b2d" stroke-width="5"/>
+   <circle cx="-17" cy="-78" r="10" fill="#172d3b"/>
+   <ellipse cy="-59" rx="24" ry="22" fill="#173045"/>
+   <path d="M-9 -49Q-8 -60 15 -70Q33 -43 13 -39H-5Z" fill="#ffce98"/>
+   <path d="M-22 -62Q-1 -76 20 -69" stroke="#ef522e" stroke-width="5" fill="none"/>
+   <circle cx="5" cy="-53" r="2.5" fill="#112733" stroke="none"/><circle cx="17" cy="-54" r="2" fill="#112733" stroke="none"/>
+   <path d="M-14 -32L-20 -20" stroke="#379b96" stroke-width="7"/>
+  </g>
+  <g id="tram" class="sketch">
+   <circle cx="-16" cy="29" r="7" fill="#e59b42"/><circle cx="16" cy="29" r="7" fill="#e59b42"/>
+   <rect x="-18" y="10" width="36" height="14" fill="#96462f"/>
+   <rect x="-30" y="0" width="60" height="16" rx="2" fill="#b86630"/>
+   <path d="M-29 1H29M-18 3V8M-9 3V8M0 3V12M9 3V8M18 3V8" stroke="#ffd173" stroke-width="2.8" fill="none"/>
+   <circle cx="-30" r="4" fill="#ffe394" stroke-width="2"/><circle cx="30" r="4" fill="#ffe394" stroke-width="2"/>
+  </g>
+ </defs>
+ <rect width="1440" height="1120" fill="#102936"/><rect width="1440" height="1120" fill="url(#sheet)"/>
+ <rect x="23" y="22" width="1394" height="1076" rx="12" class="thin"/>
+ <g transform="translate(65 69)">
+  <text class="cap">视觉编程题   /   网页游戏   /   困难</text>
+  <text y="63" font-size="46" font-weight="700">窑口摆渡　场景与锚点</text>
+  <text class="small" x="1309" y="58" text-anchor="end">设计输入　·　尺寸以逻辑坐标表为准</text>
+ </g>
+ <path class="thin" d="M65 161H1375"/>
+ <text x="65" y="207" class="section">01　东窑横剖面</text>
+ <text x="1370" y="204" text-anchor="end" class="small">前景与远景分绘。远山、屋脊、窑火和车轨不能站立。</text>
+ <g transform="translate(80 237)">
+  <rect width="1280" height="325" fill="url(#day)"/>
+  <circle cx="530" cy="121" r="87" fill="#ffe7a2"/>
+  <path d="M0 49L119 25L340 143L470 99L617 201L835 95L1037 167L1280 12V294H0Z" fill="#b95b4f"/>
+  <path d="M0 79L90 124L237 89L440 193L680 151L844 195L1098 66L1280 123V294H0Z" fill="#753e48"/>
+  <path d="M0 214L142 170L236 196L419 178L698 206L879 149L1070 189L1280 152V325H0Z" fill="#384455"/>
+  <path d="M0 248V182Q109 72 202 192V248M69 145L77 47H110L118 145" fill="#923e35" class="sketch"/>
+  <path d="M1098 216V78H1222V216Z" fill="#973d30" class="sketch"/>
+  <path d="M1055 62Q1100 72 1141 34H1179Q1220 72 1265 62L1231 85H1089Z" fill="#408478" class="sketch"/>
+  <text x="1160" y="125" font-size="20" text-anchor="middle">交盏</text>
+  <path d="M1120 148H1200V210H1120Z" fill="#ffb352"/>
+  <rect y="248" width="1280" height="77" fill="url(#coal)"/>
+  <g transform="translate(0 248)" fill="#102936">
+   <rect width="365" height="77"/><rect width="365" height="20" fill="url(#tiles)"/>
+   <rect x="680" width="195" height="77"/><rect x="680" width="195" height="20" fill="url(#tiles)"/>
+   <g transform="translate(1030 -35.5)"><rect width="250" height="112.5"/><rect width="250" height="20" fill="url(#tiles)"/></g>
+   <use href="#runner" x="180"/><use href="#cup" transform="translate(225 -3) scale(.72)"/>
+   <path class="guide" d="M520 32H600M520 24V42M600 24V42M360 0Q478 -229 600 0Q719 -229 837 0"/>
+   <use href="#tram" x="600"/>
+   <text class="coordinate" x="16" y="55">[0,73)  y=0</text>
+   <text class="coordinate" x="685" y="55">[136,175) y=0</text>
+   <text class="coordinate" x="1045" y="55">[206,257) y=−10</text>
+   <text class="coordinate" x="483" y="62">x=104 … 120</text>
+  </g>
+  <g fill="#162e40">
+   <rect x="21" y="15" width="180" height="33" rx="4"/><rect x="724" y="15" width="242" height="33" rx="4"/>
+   <text x="37" y="38" font-size="17">L1　天光与远山</text><text x="737" y="38" font-size="17">L2　烟囱、窑房、拱桥</text>
+   <rect x="371" y="132" width="244" height="33" rx="4"/><text x="384" y="155" font-size="17">L3　人物、车、落脚面</text>
+  </g>
+ </g>
+ <text x="65" y="604" class="small">西窑反向。从右侧高台起步，先落中台，再乘车向左。用冷月代替夕阳，窑温保持橙红。</text>
+ <path d="M65 638H1375 M502 661V959 M940 661V959" class="thin"/>
+ <text x="65" y="693" class="section">02　窑工</text>
+ <use href="#runner" transform="translate(250 878) scale(1.72)"/>
+ <path d="M128 878H422 M250 889V714" class="guide"/>
+ <circle cx="250" cy="878" r="4" fill="#fec05c"/><text x="262" y="870" class="coordinate">(0,0)</text>
+ <text x="65" y="915" class="small">两脚中点为判定点。角色朝移动方向，</text>
+ <text x="65" y="945" class="small">举盏时双手前合，头顶保留圆徽。</text>
+ <text x="530" y="693" class="section">03　摆渡车</text>
+ <use href="#tram" transform="translate(718 759) scale(2.85)"/>
+ <path d="M618 759H823 M632 724V751 M804 724V751 M632 731H804 M718 714V876" class="guide"/>
+ <text x="600" y="731" class="coordinate">−h</text><text x="814" y="731" class="coordinate">+h</text><text x="735" y="879" class="coordinate">x</text>
+ <text x="530" y="915" class="small">车心左右各 h。铜端帽中心对准两沿。</text>
+ <text x="530" y="945" class="small">踏面左闭右开，装饰不扩展碰撞区。</text>
+ <text x="969" y="693" class="section">04　桃花盏 / 浪花盏</text>
+ <use href="#cup" transform="translate(1060 838) scale(2.15)"/>
+ <use href="#cup" transform="translate(1254 838) scale(2.15)"/>
+ <g fill="#e76a5e"><circle cx="1049" cy="807" r="7"/><circle cx="1065" cy="799" r="6"/><circle cx="1083" cy="807" r="5"/></g>
+ <path d="M1210 799Q1225 815 1243 802T1277 802T1298 798" fill="none" stroke="#287884" stroke-width="7"/>
+ <text x="969" y="915" class="small">粉白釉色。东盏点花，西盏绘浪。</text>
+ <text x="969" y="945" class="small">在手上、地面和交接时均能辨认。</text>
+ <path d="M65 979H1375" class="thin"/>
+ <g transform="translate(65 1015)">
+  <rect width="100" height="33" fill="#102936" stroke="#b4dbc4"/><text x="114" y="23" class="coordinate">#102936</text>
+  <rect x="221" width="100" height="33" fill="#269897"/><text x="335" y="23" class="coordinate">#269897</text>
+  <rect x="445" width="100" height="33" fill="#bcf5c5"/><text x="559" y="23" class="coordinate">#BCF5C5</text>
+  <rect x="670" width="100" height="33" fill="#ffdb8e"/><text x="784" y="23" class="coordinate">#FFDB8E</text>
+  <rect x="897" width="100" height="33" fill="#f15c34"/><text x="1011" y="23" class="coordinate">#F15C34</text>
+  <rect x="1120" width="100" height="33" fill="#fff5e4"/><text x="1234" y="23" class="coordinate">#FFF5E4</text>
+ </g>
+</svg>

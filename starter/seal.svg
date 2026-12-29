@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>窑火与盏 · 题面印</title>
+  <rect width="64" height="64" rx="13" fill="#ab3324"/>
+  <path d="M13 4H51L60 13V51L51 60H13L4 51V13Z" fill="#dc502b" stroke="#ffd369" stroke-width="3"/>
+  <g fill="#fff0ca">
+    <path d="M12 31Q11 19 21 14Q19 20 23 22Q31 16 29 7Q40 13 39 21L46 13Q53 23 49 31H41Q44 26 42 23Q39 28 35 29Q38 25 33 19Q35 24 27 31Z"/>
+    <path d="M12 36H52Q47 46 38 48L41 53H23L26 48Q18 46 12 36Z"/>
+  </g>
+  <path d="M19 39Q32 42 45 39" fill="none" stroke="#bc4523" stroke-width="2"/>
+</svg>
