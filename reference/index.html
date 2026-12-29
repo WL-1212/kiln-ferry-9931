@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a1b28">
+  <meta name="color-scheme" content="dark">
+  <title>窑口摆渡 · 两盏过火</title>
+  <link rel="stylesheet" href="kiln.css">
+  <link rel="icon" href="../starter/seal.svg" type="image/svg+xml">
+</head>
+<body>
+  <main id="theatre" aria-label="窑口摆渡，桌面键盘平台跳跃游戏">
+    <canvas id="scene" width="1280" height="720" tabindex="0" aria-describedby="keys" aria-label="窑口摆渡，按住右方向再按空格，空手越过试窑">需要桌面浏览器支持 Canvas 2D。</canvas>
+    <p id="boot">正在点窑… 如果没有画面，请从项目根目录运行 node serve.mjs，再打开终端给出的本机地址。</p>
+    <div id="keys" class="voice">用左右方向键或 A D 移动，空格跳，或按住 F 朝门楼跳，E 取放，走到柜台自动交盏。X 回检查点，R 整局重开。C 进出试跳尺，方括号调相位，E 改变载物，H 改半宽，空格开始试跳，落车后按 N 随车。V 进出示范。M 控制音效。Esc 暂停与继续。</div>
+    <div id="status" class="voice" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="actions" role="group" aria-label="操作"></div>
+  </main>
+  <script type="module" src="./play.mjs"></script>
+</body>
+</html>
